@@ -6,13 +6,10 @@ library(rnaturalearth) #World map data from natural earth
 library(countrycode) #get ISO code from country´s names
 library(ggrepel) #ggplot2 extension for overlapping text labels
 library(CGPfunctions)
-library(ggplot2)
 library(gridExtra)
 library(viridis)
 library(hrbrthemes)
-library(ggplot2)
 
-setwd("~/R Scripts")
 
 #### A nivel regional
 base_regiones <- read.xlsx("FAOSTAT_data_reg.xlsx", sheetIndex = 1)
@@ -35,7 +32,7 @@ newggslopegraph(dataframe = data_g1,
                        Measurement = Valr_redu,
                        Grouping = Área,
                        Title = "Evolución de la producción de granos de cacao",
-                       SubTitle = "En millones de Tn, 2020 - 2021",
+                       SubTitle = "En millones de Tn, 2000 - 2021",
                        XTextSize = 11,
                        YTextSize = 3,
                        TitleJustify = "C",
@@ -180,8 +177,8 @@ newggslopegraph(dataframe = data_g1,
                 Times = Años ,
                 Measurement = Valr_redu,
                 Grouping = Área,
-                Title = "Evolución de la producción de granos de cacao",
-                SubTitle = "En millones de Tn, 2020 - 2021",
+                Title = "Evolución del rendimiento de granos de cacao",
+                SubTitle = "En miles de hg/ha, 2000 - 2021",
                 XTextSize = 11,
                 YTextSize = 3,
                 TitleJustify = "C",
@@ -327,7 +324,7 @@ newggslopegraph(dataframe = data_g1,
                 Measurement = Valr_redu,
                 Grouping = Área,
                 Title = "Evolución del área cosechada de granos de cacao",
-                SubTitle = "En millones de Ha, 2020 - 2021",
+                SubTitle = "En millones de Ha, 2000 - 2021",
                 XTextSize = 11,
                 YTextSize = 3,
                 TitleJustify = "C",
